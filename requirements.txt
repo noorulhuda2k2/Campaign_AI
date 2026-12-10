@@ -1,0 +1,27 @@
+﻿# CampaignAI backend dependencies
+# Recommended Python version: 3.11+
+# Install with: python -m pip install -r requirements.txt
+
+# FastAPI application and HTTP server
+fastapi
+uvicorn
+python-multipart
+
+# Validation, persistence, and image uploads
+pydantic
+email-validator
+SQLAlchemy
+Pillow
+
+# Authentication and password hashing
+python-jose[cryptography]
+passlib[bcrypt]
+
+# Backend tests and linting
+pytest
+ruff
+
+# Optional research notebook:
+# flux2_klein_4b_test.ipynb installs its Diffusers/Transformers/Hugging Face
+# packages in the notebook. Install a hardware-appropriate PyTorch build first:
+# https://pytorch.org/get-started/locally/

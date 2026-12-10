@@ -1,0 +1,10 @@
+{
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  },
+  "scripts": {
+    "dev": "concurrently -k \"npm run frontend\" \"npm run backend\"",
+    "frontend": "npm run dev --prefix ./Frontend",
+    "backend": "python -m uvicorn app.main:app --reload --app-dir ./Backend"
+  }
+}
